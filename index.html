@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banksia Park International High School - Year 10 Legal Studies Task Sheet</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Elegant Merriweather for legal headings and clean Inter for UI elements -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,300&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS Styles -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Merriweather', serif;
+        }
+
+        /* Print Media Target Optimizations */
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-card {
+                border: 1px solid #cbd5e1 !important;
+                background-color: #ffffff !important;
+                box-shadow: none !important;
+                page-break-inside: avoid;
+            }
+            .print-header {
+                border-bottom: 2px solid #000000 !important;
+            }
+            .scaffold-line {
+                border-bottom: 1px dashed #000000 !important;
+            }
+        }
+    </style>
+</head>
+<body class="py-8 px-4 sm:px-6 lg:px-8">
+
+    <!-- CONTAINER -->
+    <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden print-card">
+        
+        <!-- TOP DECORATIVE LAW BAR (Hidden on Print) -->
+        <div class="h-3 bg-gradient-to-r from-blue-900 to-indigo-800 no-print"></div>
+
+        <!-- HEADER BLOCK -->
+        <div class="p-8 sm:p-12 border-b border-slate-200 bg-slate-50 print-header">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-widest text-indigo-800 mb-1">Assessment Task Outline</h4>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight leading-none mb-3">
+                        Banksia Park <span class="text-indigo-900">International High School</span>
+                    </h1>
+                    <p class="text-lg font-medium text-slate-600">Year 10 Legal Studies: Youth Diversion Program Proposal</p>
+                </div>
+                <!-- Interactive Action Bar (no-print) -->
+                <div class="flex gap-3 no-print w-full sm:w-auto">
+                    <button onclick="window.print()" class="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-indigo-900 hover:bg-indigo-800 text-white font-semibold text-sm px-5 py-3 rounded-lg shadow-md transition-all active:scale-95">
+                        <i class="fa-solid fa-print"></i> Print or Save PDF
+                    </button>
+                </div>
+            </div>
+
+            <!-- METADATA INFORMATION GRID -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mt-8 pt-8 border-t border-slate-200">
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm print-card">
+                    <span class="text-xxs font-bold text-slate-400 uppercase block tracking-wider mb-1">Task Structure</span>
+                    <span class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+                        <i class="fa-solid fa-users text-indigo-700"></i> Individual / Pairs
+                    </span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm print-card">
+                    <span class="text-xxs font-bold text-slate-400 uppercase block tracking-wider mb-1">Target Length</span>
+                    <span class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+                        <i class="fa-solid fa-file-word text-indigo-700"></i> 800 - 1000 Words
+                    </span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm print-card">
+                    <span class="text-xxs font-bold text-slate-400 uppercase block tracking-wider mb-1">Course Weighting</span>
+                    <span class="text-sm font-semibold text-slate-800 flex items-center gap-2">
+                        <i class="fa-solid fa-scale-balanced text-indigo-700"></i> Transition Unit
+                    </span>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm print-card">
+                    <span class="text-xxs font-bold text-slate-400 uppercase block tracking-wider mb-1">Due Date</span>
+                    <span class="text-sm font-semibold text-slate-800 flex items-center gap-2 text-indigo-900">
+                        <i class="fa-solid fa-calendar-check text-indigo-700"></i> Friday, Week 9
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT SPACE -->
+        <div class="p-8 sm:p-12 space-y-12">
+            
+            <!-- SECTION: OVERVIEW -->
+            <section class="space-y-4">
+                <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-compass text-indigo-900"></i> Task Overview
+                </h2>
+                <div class="text-slate-600 space-y-4 leading-relaxed text-sm sm:text-base">
+                    <p>
+                        In your previous assessment task, you successfully mapped out how a young person travels through the formal criminal legal system (including police arrest, charges, court appearances, and detention). In this task, you will take on the role of a creative legal designer to build an alternative path: a <strong>Youth Diversion Program</strong>.
+                    </p>
+                    <p>
+                        A <strong>diversion program</strong> is a structured legal alternative. Instead of sending a young person (such as Dujuan in <em>In My Blood It Runs</em>) into youth prisons like Don Dale, they are diverted into a positive community setup designed to rehabilitate them, address their challenges, and help them make better future decisions.
+                    </p>
+                    <p class="font-medium text-slate-800">
+                        Your goal is to write a structured proposal for a program that delivers meaningful rehabilitation for the young offender while keeping the community safe.
+                    </p>
+                </div>
+            </section>
+
+            <!-- SECTION: BLUEPRINT -->
+            <section class="space-y-6">
+                <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-map-location-dot text-indigo-900"></i> Your Program Blueprint (The 4 Core Sections)
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">To support your planning, structure your proposal using these four basic parts (aiming for roughly 200–250 words per section):</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-indigo-50/50 p-6 rounded-xl border border-indigo-100/80 shadow-sm print-card">
+                        <h3 class="text-lg font-bold text-indigo-955 mb-2 flex items-center gap-2">
+                            <span class="bg-indigo-900 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-sans">1</span> 
+                            Section 1: Program Goal & Target Group
+                        </h3>
+                        <ul class="text-xs text-indigo-950/80 space-y-2 mt-3 list-disc pl-4 leading-relaxed">
+                            <li>Define a positive, encouraging <strong>program name</strong> and location (e.g. farm, coastal camp, local sports or trade workshop hub).</li>
+                            <li>Identify the targeted <strong>youth age group</strong> (e.g., ages 10 to 14).</li>
+                            <li>Explain why community program activities are a better option for youth than a locked detention center.</li>
+                        </ul>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-indigo-50/50 p-6 rounded-xl border border-indigo-100/80 shadow-sm print-card">
+                        <h3 class="text-lg font-bold text-indigo-955 mb-2 flex items-center gap-2">
+                            <span class="bg-indigo-900 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-sans">2</span> 
+                            Section 2: The Legal Crossroads
+                        </h3>
+                        <p class="text-xs text-indigo-950/80 leading-relaxed mb-2">Identify exactly where the youth is sent to your program on your legal flowchart. Select <strong>one</strong>:</p>
+                        <ul class="text-xs text-indigo-950/80 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><strong>The Police Crossroads (Pre-Court):</strong> Police catch the youth doing minor mischief and send them directly to your program instead of charging them. Completion ensures a clean slate.</li>
+                            <li><strong>The Court Crossroads (Instead of Detention):</strong> The Magistrate pauses a secure sentence and sends the youth to complete your program as a restorative pathway.</li>
+                        </ul>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-indigo-50/50 p-6 rounded-xl border border-indigo-100/80 shadow-sm print-card">
+                        <h3 class="text-lg font-bold text-indigo-955 mb-2 flex items-center gap-2">
+                            <span class="bg-indigo-900 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-sans">3</span> 
+                            Section 3: The Daily Blueprint & Support
+                        </h3>
+                        <ul class="text-xs text-indigo-950/80 space-y-2 mt-3 list-disc pl-4 leading-relaxed">
+                            <li>Describe the <strong>daily schedule of activities</strong> (e.g., cultural mentoring from Elders, trade skills training, physical sports, animal handling, cooking, tutoring).</li>
+                            <li>Detail who is there to support them (e.g., community mentors, youth workers, sports coaches, counselors).</li>
+                            <li>Explain how these steps build self-worth and practical life skills.</li>
+                        </ul>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="bg-indigo-50/50 p-6 rounded-xl border border-indigo-100/80 shadow-sm print-card">
+                        <h3 class="text-lg font-bold text-indigo-955 mb-2 flex items-center gap-2">
+                            <span class="bg-indigo-900 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs font-sans">4</span> 
+                            Section 4: Public Safety & Making Amends
+                        </h3>
+                        <ul class="text-xs text-indigo-950/80 space-y-2 mt-3 list-disc pl-4 leading-relaxed">
+                            <li>Explain how the youth takes responsibility and <strong>makes amends to victims</strong> (e.g., writing formal apology letters, cleaning graffiti, doing local projects).</li>
+                            <li>Explain how you protect public safety (e.g., strict structure, high staff supervision ratios, evening curfew check-ins).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: RUBRIC -->
+            <section class="space-y-4">
+                <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-list-check text-indigo-900"></i> Assessment Rubric
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">This rubric is adapted from the SACE Stage 1 Performance Standards to show you exactly how you can succeed:</p>
+                
+                <div class="overflow-x-auto border border-slate-200 rounded-xl shadow-sm print-card">
+                    <table class="min-w-full divide-y divide-slate-200 text-xs sm:text-sm text-left">
+                        <thead class="bg-slate-50 text-slate-700 font-bold">
+                            <tr>
+                                <th class="px-4 py-3 sm:px-6 w-1/4">Performance Area</th>
+                                <th class="px-4 py-3 text-indigo-900 bg-indigo-50/55">Grade A</th>
+                                <th class="px-4 py-3">Grade B</th>
+                                <th class="px-4 py-3 text-emerald-900 bg-emerald-50/20">Grade C (Pass)</th>
+                                <th class="px-4 py-3">Grade D/E</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-600">
+                            <!-- Criterion 1 -->
+                            <tr class="align-top">
+                                <td class="px-4 py-4 sm:px-6 font-semibold text-slate-800">
+                                    <span class="block text-indigo-900 font-bold mb-1">Applying the Law</span>
+                                    <span class="text-xxs font-normal uppercase text-slate-400 block tracking-wider">SACE Focus: UA2</span>
+                                </td>
+                                <td class="px-4 py-4 bg-indigo-50/20">
+                                    <strong>Excellent & Detailed</strong><br><br>You apply legal pathways (like Crossroads) perfectly to show exactly how your program hooks into the justice system.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>Clear & Accurate</strong><br><br>You apply legal pathways correctly, demonstrating a solid understanding of how your program fits the system.
+                                </td>
+                                <td class="px-4 py-4 bg-emerald-50/10">
+                                    <strong>Generally Correct</strong><br><br>You apply basic legal pathways correctly, showing how your program interacts with the law.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>Limited or Basic</strong><br><br>Some legal pathways are mentioned, but connections are missing, confusing, or highly limited.
+                                </td>
+                            </tr>
+                            <!-- Criterion 2 -->
+                            <tr class="align-top">
+                                <td class="px-4 py-4 sm:px-6 font-semibold text-slate-800">
+                                    <span class="block text-indigo-900 font-bold mb-1">Choices & Balance</span>
+                                    <span class="text-xxs font-normal uppercase text-slate-400 block tracking-wider">SACE Focus: AE2</span>
+                                </td>
+                                <td class="px-4 py-4 bg-indigo-50/20">
+                                    <strong>Persuasive & Balanced</strong><br><br>You give convincing reasons for your choices. You perfectly balance youth support with keeping the community safe.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>Well-Considered</strong><br><br>You show logical design reasons and a clear balance between supporting youth and public safety.
+                                </td>
+                                <td class="px-4 py-4 bg-emerald-50/10">
+                                    <strong>Sensible</strong><br><br>You give reasonable arguments. You attempt to balance support with safety, though one side may be weaker.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>One-Sided or Minimal</strong><br><br>Your proposal is highly one-sided (e.g. only supports youth, lacks safety) or lacks logical reasons.
+                                </td>
+                            </tr>
+                            <!-- Criterion 3 -->
+                            <tr class="align-top">
+                                <td class="px-4 py-4 sm:px-6 font-semibold text-slate-800">
+                                    <span class="block text-indigo-900 font-bold mb-1">Expressing Ideas</span>
+                                    <span class="text-xxs font-normal uppercase text-slate-400 block tracking-wider">SACE Focus: CC1</span>
+                                </td>
+                                <td class="px-4 py-4 bg-indigo-50/20">
+                                    <strong>Professional & Structured</strong><br><br>Your writing flows beautifully. Specialized terms (rerehabilitation, diversion, amends) are used perfectly.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>Well-Structured</strong><br><br>Your writing is organized and easy to follow. Key legal terms are used correctly throughout most of the text.
+                                </td>
+                                <td class="px-4 py-4 bg-emerald-50/10">
+                                    <strong>Clear & Satisfactory</strong><br><br>Your proposal is clear and understandable. Basic legal vocabulary is used correctly.
+                                </td>
+                                <td class="px-4 py-4">
+                                    <strong>Difficult to Follow</strong><br><br>Writing is disorganized, hard to read, or highly repetitive. Specialized terms are missing.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SECTION: SCAFFOLD -->
+            <section class="space-y-4">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-200 pb-2 gap-4">
+                    <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-keyboard text-indigo-900"></i> Step-by-Step Writing Template (Scaffold)
+                    </h2>
+                    <button onclick="copyScaffold()" class="no-print w-full sm:w-auto flex items-center justify-center gap-2 border-2 border-indigo-900 hover:bg-indigo-50 text-indigo-900 font-semibold text-xs px-4 py-2 rounded-lg transition active:scale-95">
+                        <i class="fa-solid fa-copy"></i> Copy Template Text
+                    </button>
+                </div>
+                <p class="text-slate-600 text-sm sm:text-base">Use this structure to easily draft your paragraphs. Copy the text below and expand upon each sentence:</p>
+                
+                <div id="scaffold-box" class="bg-slate-50 p-6 sm:p-8 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed font-sans space-y-6">
+                    <div>
+                        <h4 class="font-bold text-slate-800 uppercase border-b border-slate-200 pb-1 mb-2">Section 1: Program Name, Goal & Target Group</h4>
+                        <p>Our youth diversion program is called <span class="scaffold-line border-b border-dashed border-slate-400 px-8"></span>. It is specifically designed for young people aged <span class="scaffold-line border-b border-dashed border-slate-400 px-6"></span> who are experiencing challenges with <span class="scaffold-line border-b border-dashed border-slate-400 px-10"></span>. Our program is located at/in <span class="scaffold-line border-b border-dashed border-slate-400 px-10"></span> because this environment provides <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span>. We believe this program is a significantly better alternative than standard youth detention because detention centers often cause young people to <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>, whereas our program will actively support them by <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-slate-800 uppercase border-b border-slate-200 pb-1 mb-2">Section 2: The Legal Crossroads</h4>
+                        <p>We have decided that our program will operate at the <span class="scaffold-line border-b border-dashed border-slate-400 px-12">[Police Crossroads OR Court Crossroads]</span>. We chose this specific legal intercept point because <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>. When a young person enters our program, their standard legal process will pause. If they complete our program requirements successfully, their ultimate legal outcome will be <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>. This approach is fair and effective within the justice system because <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-slate-800 uppercase border-b border-slate-200 pb-1 mb-2">Section 3: The Daily Blueprint & Support</h4>
+                        <p>A typical day in our program begins at <span class="scaffold-line border-b border-dashed border-slate-400 px-8">[Time]</span> with <span class="scaffold-line border-b border-dashed border-slate-400 px-12">[Morning activity/Routine]</span>. Throughout the duration of the program, the young people will actively participate in safely structured activities such as <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span> and <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span>. These activities are designed to help them learn <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>. To support them through this journey, our staff will include <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span> (e.g., elders, qualified mentors, trade teachers) who will <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>. This specific environment will help rehabilitate the young person because <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-slate-800 uppercase border-b border-slate-200 pb-1 mb-2">Section 4: Public Safety & Making Amends</h4>
+                        <p>To ensure the local community remains completely safe, our program enforces strict safety guidelines, including <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span> and <span class="scaffold-line border-b border-dashed border-slate-400 px-12"></span>. We also believe that rehabilitation requires the young person to take responsibility for their past actions. They will make amends to the community by <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span> (e.g., restoring what was broken, assisting community groups, writing a reflective apology). This model balances the personal development needs of the young person with public safety because <span class="scaffold-line border-b border-dashed border-slate-400 px-16"></span>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION: LINKS -->
+            <section class="space-y-4 no-print">
+                <h2 class="text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-link text-indigo-900"></i> Student Research Links
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">Explore these real-world Australian programs to find ideas and inspiration for your own project:</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
+                    <!-- Link Card 1 -->
+                    <a href="https://backtrack.org.au/" target="_blank" class="block p-5 bg-white border border-slate-200 rounded-xl shadow-sm hover:border-indigo-400 hover:shadow-md transition group">
+                        <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-900 flex items-center justify-between mb-2">
+                            <span>BackTrack Youth Works (NSW)</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-indigo-600 transition text-xs"></i>
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">A famous program that uses dog training, farming, and trade work to help at-risk kids find routine and learn valuable skills.</p>
+                    </a>
+                    
+                    <!-- Link Card 2 -->
+                    <a href="https://www.ntcommunity.org.au/service/gap-youth-and-community-centre-aboriginal-corporation-community-youth-diversion/" target="_blank" class="block p-5 bg-white border border-slate-200 rounded-xl shadow-sm hover:border-indigo-400 hover:shadow-md transition group">
+                        <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-900 flex items-center justify-between mb-2">
+                            <span>The Gap Youth Centre (NT)</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-indigo-600 transition text-xs"></i>
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">A community program in Central Australia (where Dujuan lives) that focuses on cultural activities, sports, and direct mentoring.</p>
+                    </a>
+                    
+                    <!-- Link Card 3 -->
+                    <a href="https://www.gotocourt.com.au/criminal-law/sa/diversion-in-south-australia" target="_blank" class="block p-5 bg-white border border-slate-200 rounded-xl shadow-sm hover:border-indigo-400 hover:shadow-md transition group">
+                        <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-900 flex items-center justify-between mb-2">
+                            <span>SA Legal System Guide</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-indigo-600 transition text-xs"></i>
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">An easy guide explaining how police cautions, family conferences, and court-mandated options work in South Australia.</p>
+                    </a>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- FOOTER BLOCK -->
+        <div class="bg-slate-50 p-6 sm:px-12 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center text-xxs text-slate-400 font-medium uppercase tracking-wider gap-4">
+            <span>© Banksia Park International High School</span>
+            <span>Subject: Year 10 SACE Legal Studies Transition</span>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION TOAST (Hidden) -->
+    <div id="toast" class="fixed bottom-6 right-6 bg-slate-900 text-white text-xs font-semibold px-4 py-3 rounded-lg shadow-lg flex items-center gap-2 transform translate-y-24 opacity-0 transition duration-300 pointer-events-none no-print">
+        <i class="fa-solid fa-check-circle text-emerald-400 text-base"></i>
+        <span>SCAFFOLD TEXT COPIED TO CLIPBOARD!</span>
+    </div>
+
+    <!-- JAVASCRIPT HANDLERS -->
+    <script>
+        function copyScaffold() {
+            // Target the clean, plain-text equivalent of the student scaffold
+            const cleanText = `[INSERT YOUR CREATIVE PROGRAM TITLE HERE]
+Designed by: [Your Name or Partner Names]
+
+SECTION 1: PROGRAM NAME, GOAL & TARGET GROUP
+Our youth diversion program is called ________. It is specifically designed for young people aged ______ who are experiencing challenges with _______. Our program is located at/in _______ because this environment provides _______. We believe this program is a significantly better alternative than standard youth detention because detention centers often cause young people to ________, whereas our program will actively support them by ________.
+
+SECTION 2: THE LEGAL CROSSROADS
+We have decided that our program will operate at the [select: Police Crossroads OR Court Crossroads]. We chose this specific legal intercept point because _______. When a young person enters our program, their standard legal process will pause. If they complete our program requirements successfully, their ultimate legal outcome will be _______. This approach is fair and effective within the justice system because _______.
+
+SECTION 3: THE DAILY BLUEPRINT & SUPPORT
+A typical day in our program begins at [Time] with [Morning activity/Routine]. Throughout the duration of the program, the young people will actively participate in safely structured activities such as ________ and ________. These activities are designed to help them learn ________. To support them through this journey, our staff will include ________ (e.g., elders, qualified mentors, trade teachers) who will ________. This specific environment will help rehabilitate the young person because _______.
+
+SECTION 4: PUBLIC SAFETY & MAKING AMENDS
+To ensure the local community remains completely safe, our program enforces strict safety guidelines, including ________ and ________. We also believe that rehabilitation requires the young person to take responsibility for their past actions. They will make amends to the community by ________ (e.g., restoring what was broken, assisting community groups, writing a reflective apology). This model balances the personal development needs of the young person with public safety because ________.`;
+
+            // Setup a temporary text area to bypass iFrame security blocks
+            const textarea = document.createElement("textarea");
+            textarea.value = cleanText;
+            document.body.appendChild(textarea);
+            textarea.select();
+            
+            try {
+                document.execCommand('copy');
+                
+                // Show floating Toast confirmation
+                const toast = document.getElementById('toast');
+                toast.classList.remove('translate-y-24', 'opacity-0');
+                toast.classList.add('translate-y-0', 'opacity-100');
+                
+                setTimeout(() => {
+                    toast.classList.remove('translate-y-0', 'opacity-100');
+                    toast.classList.add('translate-y-24', 'opacity-0');
+                }, 3000);
+            } catch (err) {
+                console.error("Clipboard copy failed.", err);
+            }
+            document.body.removeChild(textarea);
+        }
+    </script>
+</body>
+</html>
